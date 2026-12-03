@@ -1,0 +1,4 @@
+﻿mo_hinh,so_to_hop_thu,tham_so_tot_nhat
+Naive Bayes,30,"{""clf__alpha"": 0.1, ""tfidf__min_df"": 2, ""tfidf__ngram_range"": [1, 2]}"
+Logistic Regression,48,"{""clf__C"": 3, ""clf__class_weight"": null, ""tfidf__min_df"": 2, ""tfidf__ngram_range"": [1, 2]}"
+Linear SVC,48,"{""clf__C"": 1, ""clf__class_weight"": ""balanced"", ""tfidf__min_df"": 1, ""tfidf__ngram_range"": [1, 3]}"

@@ -1,0 +1,20 @@
+﻿chi_so,truoc_tien_xu_ly,sau_tien_xu_ly,thay_doi_%
+Kích thước từ vựng (số từ khác nhau),10186,7675,-24.7
+"Số từ chỉ xuất hiện 1 lần (nhiễu, lỗi gõ)",6008,4038,-32.8
+Số token trung bình / review,18.26,11.07,-39.4
+Tổng số token,172161,104339,-39.4
+
+chi_so,so_lan
+G1 – Số PII còn sót được che thêm,0
+G2 – Số review được sửa bảng mã Unicode (NFC),62
+G2 – Số lần chuẩn hóa vị trí dấu thanh (hoà→hòa),254
+G3 – Số URL bị xóa,0
+G3 – Số emoji/emoticon chuyển thành token cảm xúc,694
+G3 – Số từ kéo dài được rút gọn (chánnn→chán),277
+"G3 – Số lần nhắc số tiền chuẩn hóa thành toktien (70k, 2tr)",610
+G4 – Số lần thay teencode/viết tắt,9733
+G5 – Số từ ghép được nối (đăng ký→đăng_ký),28994
+G6 – Số cụm phủ định được gộp (không_tốt),6280
+G7 – Số từ dừng bị loại,34694
+Số review rỗng sau tiền xử lý (bị loại),23
+Thời gian xử lý (giây) – bộ tách từ: pyvi,5.9

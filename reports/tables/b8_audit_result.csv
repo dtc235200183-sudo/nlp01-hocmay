@@ -1,0 +1,4 @@
+﻿so_sanh,accuracy,macro_f1
+Nhãn số sao  vs  Nhãn người,0.8264,0.8138
+Mô hình  vs  Nhãn số sao,0.8302,0.8216
+Mô hình  vs  Nhãn người (điểm 'thật'),0.9358,0.9247

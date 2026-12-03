@@ -1,0 +1,7 @@
+# Đầy đủ thư viện để chạy lại pipeline Bước 1–8 và kiểm thử (Python >= 3.10).
+# Phiên bản chính xác nhóm đã dùng: requirements.lock.txt
+-r requirements.txt
+matplotlib>=3.7
+tabulate>=0.9          # pandas.to_markdown() dùng cho file tóm tắt
+google-play-scraper>=1.2.7
+pytest>=8.0

@@ -1,0 +1,9 @@
+# Môi trường ảo, file tạm
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+# Dữ liệu review (thô và đã xử lý) không đưa lên GitHub công khai
+data/
+# Khóa đáp án gán nhãn tay Bước 8
+models/b8_audit_key.csv

@@ -1,0 +1,11 @@
+﻿app_name,label_name,count,mean,std,median,min,max,mean_chars
+Hi FPT,Tiêu cực,1330,21.3,22.2,15.0,1,332,92.1
+Hi FPT,Tích cực,859,12.7,14.3,8.0,1,181,56.2
+My MobiFone,Tiêu cực,1322,22.8,21.5,16.0,1,146,98.0
+My MobiFone,Tích cực,659,12.5,13.5,8.0,1,112,54.4
+My VNPT,Tiêu cực,1605,24.3,23.0,18.0,1,230,104.6
+My VNPT,Tích cực,670,14.0,16.4,9.0,1,125,61.0
+My Viettel,Tiêu cực,1178,21.0,19.9,15.0,1,117,90.1
+My Viettel,Tích cực,721,12.3,15.8,7.0,1,116,53.1
+Saymee,Tiêu cực,454,19.4,19.0,14.0,1,119,81.1
+Saymee,Tích cực,653,5.9,6.8,4.0,1,89,25.5

@@ -1,0 +1,7 @@
+﻿buoc,so_dong_con_lai,so_dong_bi_loai
+Dữ liệu sau ẩn danh (đầu vào B3),14753,0
+Bỏ review rỗng hoặc không có chữ/emoji,14745,8
+Bỏ review trùng mã (crawl lặp),14745,0
+Bỏ review trùng nội dung,11720,3025
+Bỏ review tiếng Anh,11714,6
+Tách review 3★ ra file riêng -> dữ liệu 2 lớp,9451,2263
